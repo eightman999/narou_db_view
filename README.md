@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # narou_db_view — RETIRED
 
 > **Status: retired (2026-09-09).**
@@ -19,3 +21,7 @@
 - 通常updateとrepairを区別する
 
 コードと履歴はhistorical prototypeとして残しますが、仕様・実装の正典ではありません。
+
+---
+
+Support this work: [GitHub Sponsors](https://github.com/sponsors/eightman999)
